@@ -1,0 +1,16 @@
+{
+  "name": "ar_buddy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@mediapipe/pose": "^0.5.1675469404",
+    "three": "^0.187.0"
+  }
+}
